@@ -4,7 +4,7 @@
 <img src="./gifs/blob-sunglasses.gif" width="30"/> Hola! Yo soy (FV) Fravelz <img src="./gifs/saludando.gif" width="35">
 </h1>
 
-<h2 align="center">Desarrollador Web | Frontend | UX/UI | Minimalismo y Funcional </h2>
+<h2 align="center">Desarrollador Web | Fullstack | UX/UI | Minimalismo y Funcional </h2>
 
 > <b>💎 *1% Mejor que Ayer...*</b>
 >
@@ -33,6 +33,15 @@
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next JS](https://img.shields.io/badge/next.js-000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+**Backend / datos:**
+
+![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
 
 <table>
   <tr>
