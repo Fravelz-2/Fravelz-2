@@ -104,9 +104,9 @@
   <table>
     <tr>
       <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Fravelz&theme=tokyonight&hide_border=true" alt="Información de contribución/racha actual/racha más larga" width="100%" /> 
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Fravelz-2&theme=tokyonight&hide_border=true" alt="Información de contribución/racha actual/racha más larga" width="100%" /> 
         <img src="./gifs/linea.gif"><br><br>
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=fravelz&theme=tokyo-night&hide_border=true&area=true" alt="Contribuciones en mis últimos ~30 días" width="100%" />
+        <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fravelz-2&theme=tokyo-night&hide_border=true&area=true" alt="Contribuciones en mis últimos ~30 días" width="100%" />
       </td>
     </tr>
     <tr>
