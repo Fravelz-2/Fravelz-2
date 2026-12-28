@@ -80,10 +80,10 @@
       </a>
     </td>
     <td>
-      <a href="https://icfes-master.vercel.app/" target=" _blank">
-        <img width="100%" src="./imagenes/ICFES Master.png" />
+      <a href="https://web-about-fravelz.vercel.app/" target=" _blank">
+        <img width="100%" src="./imagenes/About Me.png" />
         <br><br>
-       <p align="center">Ir a Proyecto ICFES Master (200 OK, en desarrollo)</p>
+       <p align="center">Ir a Sobre Mí (About Me)</p>
       </a>
     </td>
   </tr>
